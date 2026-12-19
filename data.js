@@ -646,8 +646,8 @@ window.STATE_ASSISTANCE_DATA = [
 ];
 
 window.STATE_ASSISTANCE_META = {
-  "asOf": "December 18, 2026",
-  "lastChecked": "2026-12-18",
+  "asOf": "December 19, 2026",
+  "lastChecked": "2026-12-19",
   "sources": [
     "Grants.gov",
     "USAspending.gov"
